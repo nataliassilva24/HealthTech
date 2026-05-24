@@ -18,7 +18,7 @@ Estudante: **Natalia Santana Silva** | RM557347 | 2TDS
 
 ## Tecnologias
 
-- Java 17 + Spring Boot 3.2
+- Java 21 + Spring Boot 3.2
 - Spring Data JPA + Oracle Database (ojdbc11)
 - Flyway (migrations Oracle)
 - Spring Security + JWT (jjwt 0.12.3)
@@ -151,10 +151,10 @@ Para autenticar no Swagger:
 
 | Arquivo | Descrição |
 |---------|-----------|
-| `V1__create_table_usuarios.sql` | Tabela USUARIOS + SEQUENCE + TRIGGER |
-| `V2__create_table_pacientes.sql` | Tabela PACIENTES + SEQUENCE + TRIGGER |
-| `V3__create_table_prontuarios.sql` | Tabela PRONTUARIOS + SEQUENCE + TRIGGER |
-| `V4__create_table_exames.sql` | Tabela EXAMES + SEQUENCE + TRIGGER |
+| `V1__create_table_usuarios.sql` | Tabela USUARIOS + SEQUENCE |
+| `V2__create_table_pacientes.sql` | Tabela PACIENTES + SEQUENCE |
+| `V3__create_table_prontuarios.sql` | Tabela PRONTUARIOS + SEQUENCE |
+| `V4__create_table_exames.sql` | Tabela EXAMES + SEQUENCE |
 | `V5__insert_dados_iniciais.sql` | Dados de exemplo |
 
 ---

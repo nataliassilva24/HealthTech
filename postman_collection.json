@@ -139,7 +139,7 @@
             },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"nome\": \"Carlos Souza\",\n  \"cpf\": \"987.654.321-00\",\n  \"dataNascimento\": \"1990-06-20\",\n  \"telefone\": \"(11) 91234-5678\",\n  \"email\": \"carlos.souza@email.com\",\n  \"endereco\": \"Av. Paulista, 500, São Paulo - SP\"\n}",
+              "raw": "{\n  \"nome\": \"Carlos Souza\",\n  \"cpf\": \"871.263.170-30\",\n  \"dataNascimento\": \"1990-06-20\",\n  \"telefone\": \"(11) 91234-5678\",\n  \"email\": \"carlos.souza@email.com\",\n  \"endereco\": \"Av. Paulista, 500, São Paulo - SP\"\n}",
               "options": { "raw": { "language": "json" } }
             }
           }
